@@ -1,0 +1,62 @@
+/* list.css */
+
+body {
+  background-color: #f5f5f5;
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, "Noto Sans KR", sans-serif;
+}
+
+/* 제목 */
+h1 {
+  text-align: center;
+  margin: 40px 0 20px;
+  font-size: 24px;
+  color: #333;
+}
+
+/* 회원이 없습니다 문구 */
+.no-member {
+  text-align: center;
+  font-size: 15px;
+  color: #777;
+  margin-top: 20px;
+}
+
+/* 테이블 */
+table {
+  width: 80%;
+  max-width: 900px;
+  margin: 0 auto 40px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* 테이블 헤더 */
+table th {
+  background-color: #4a90e2;
+  color: #ffffff;
+  padding: 12px 10px;
+  font-size: 14px;
+}
+
+/* 테이블 바디 */
+table td {
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #444;
+  border-bottom: 1px solid #e5e5e5;
+  text-align: center;
+}
+
+/* 마지막 행 테두리 제거 */
+table tr:last-child td {
+  border-bottom: none;
+}
+
+/* 홀/짝 줄 배경색 구분 */
+table tr:nth-child(even) td {
+  background-color: #fafafa;
+}

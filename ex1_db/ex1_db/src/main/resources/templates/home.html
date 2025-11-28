@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>메인페이지</title>
+    <link rel="stylesheet" th:href="@{/css/home.css}">
+    <link rel="stylesheet" th:href="@{/css/header.css}">
+</head>
+
+<body>
+    <div th:replace="~{layout/header :: header}"></div>
+
+    <main>
+        <h1>
+            <span th:if="${session.loginId != null}" th:text="|${session.loginId}님 |" id="loginId"></span>
+            홈페이지에 오신 것을 환영합니다
+        </h1>
+    </main>
+
+</body>
+
+</html>
